@@ -1,0 +1,2211 @@
+[
+  {
+    "question": "Dreamscape Flowers (DF) is a well-known global company with a large network of partners in various regions. DF currently has a number of manual processes with varied complexity. Some of these processes involve lifecycle management that DF is looking to automate as part of a broad digital transformation initiative. In what three ways can Salesforce Partnership Management (PRM) help DF? Choose 3 answers",
+    "options": [
+      "A. Automating partner onboarding process",
+      "B. Helping partners manage their payments and file taxes",
+      "C. Providing reports and dashboards access to partners",
+      "D. Preventing channel conflict"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers (UC) would like to create a site for its existing customers. The site will contain articles, manuals, and FAQs. The site will also contain access to UC's Contracts object specific to each customer and the ability for customers to update their billing information, requiring them to log in to the site to access any information. Which template should UC select when building its site?",
+    "options": [
+      "A. Customer Service",
+      "B. Customer Account Portal",
+      "C. Partner Central",
+      "D. Help Center"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) is using the Customer Account Portal template and would like to differentiate the options available on the navigation menu based on the profile of the authenticated user visiting their customer portal. Which Experience Cloud functionality should UMS use to accomplish this?",
+    "options": [
+      "A. Sharing Rules",
+      "B. CSS Overrides",
+      "C. Permission Sets",
+      "D. Audience Targeting"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters wants to add a background image to a record list of products in its digital experience. How should an administrator accomplish this?",
+    "options": [
+      "A. Use an HTML component",
+      "B. Create CMS items.",
+      "C. Use a Flexible page layout.",
+      "D. Build a custom Lightning component."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "What are three goals Ursa Major Solar can accomplish with Experience Cloud moderation functionality? Choose 3 answers",
+    "options": [
+      "A. Allow members to remove other members from the Experience site if desired.",
+      "B. Track Flagging and moderation activity within the Experience site.",
+      "C. Allow members to flag posts, comments, files, and messages that are inappropriate or spam.",
+      "D. Designate specific users as moderators so that they can closely monitor the site.",
+      "E. Give members Audience Targeting permissions within the Experience site."
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Ursa Major Solar would like its authenticated external users to be able to search for Quote and Contract objects but not Opportunity or Asset objects. Which two standard features allow an administrator to accomplish that? Choose 2 answers",
+    "options": [
+      "A. Remove Opportunity and Asset from the Title Menu component in the property editor.",
+      "B. Remove Opportunity and Asset from the navigation Menu component in the property editor.",
+      "C. Remove Opportunity and Asset from the object list in the Global Search Result component property editor.",
+      "D. Remove Opportunity and Asset from the Autocomplete object list in the Search component property editor."
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Which three items are reportable by a site administrator through Google Analytics for Experience Cloud sites? Choose 3 answers",
+    "options": [
+      "A. Page View by Salesforce Object",
+      "B. Search Activity",
+      "C. User Login History Option",
+      "D. Number of Case Created by user",
+      "E. Contact Support page Activity"
+    ],
+    "correct": [
+      0,
+      1,
+      4
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Insightopia is planning to create a high-performance site for its partners. The Home page will feature multiple custom components that will provide insights and trends along with near real-time updates. Which template should Insightopia consider for its site?",
+    "options": [
+      "A. Partner Central",
+      "B. Customer Account Portal",
+      "C. Build Your Own (LWR)",
+      "D. Help Center"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks has recently rolled out a new Experience Cloud site for its customers. The site has been activated and the contacts have been enabled as customer users. However, none of the users received their login credentials in an email. What caused this issue?",
+    "options": [
+      "A. The sender's email address was changed while it was pending verification.",
+      "B. The welcome emails were not enabled for the site.",
+      "C. The sender's email address was changed and not verified.",
+      "D. The roles were not enabled for the users."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "DreamHouse Realty (DR) is looking to enter the insurance business. After discussing with a business advisor, DR has decided to use independent agents to manage claims. Which two features are available for DR to implement a solution involving insurance agent persona? Choose 2 answers",
+    "options": [
+      "A. Financial Services Community permission set license",
+      "B. Insurance Agent Portal Lightning template",
+      "C. Financial Services Lightning template",
+      "D. Insurance agent permission set license"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Which step does the system administrator have to take to create a partner user?",
+    "options": [
+      "A. Create a partner queue, and add users to it.",
+      "B. Select Enable Partner User from the Contact Detail page.",
+      "C. Assign the Gold Partner permission to the user.",
+      "D. Add the user to the All Partner Portal Users public group."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) offers a new product that is different in North America, EMEA, and Asia Pacific regions. Pages have been created and published for this product. The site manager has applied criteria to ensure visibility for these products are applied as per the requirement for each region. NTO further wants to control the users who see a specific page of this product by setting its visibility. Which three visibility options are available in Experience Cloud? Choose 3 answers",
+    "options": [
+      "A. Audience",
+      "B. None",
+      "C. Default",
+      "D. Personal",
+      "E. Visible"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "DreamHouse Realty is planning to launch a digital experience for its partners where they will be able to pick a Lead from shared leads and start working toward getting the lead converted into an Opportunity. Which two steps are part of setting up Lead Sharing or Lead Distribution for partners? Choose 2 answers",
+    "options": [
+      "A. Enable \"Allow External Lead Sharing\" in Digital Experience settings.",
+      "B. Create Page Layouts for Lead Distribution.",
+      "C. Configure Lead Creation and Lead Distribution inside PRM Workspace.",
+      "D. Create Assignment Rules for Lead Distribution."
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Cloud Kicks (CK) wants potential customers to use self-registration to sign up and gain access to its new site. CK uses Person Accounts for its customers. How should the CK system administrator configure self-registration?",
+    "options": [
+      "A. Leave the Account field blank.",
+      "B. Create a trigger on User to convert the Contact to a Person Account.",
+      "C. Set the profile to the standard Person Account profile.",
+      "D. Create a flow to convert the Contact to a Person Account."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) noticed that guest users are unable to see images on its customer portal. Which setting should UMS enable in order for guest users to see the images?",
+    "options": [
+      "A. \"Enable Image Connect for guest users\" in the Administration Workspace",
+      "B. \"Let guest users view asset files and CMS content available to the community\" in the Administration Workspace",
+      "C. \"Allow guest users to self register\" in the Administration Workspace",
+      "D. The \"Jepson\" theme in the Builder Workspace"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) is building a new self-service site for its large global customer base. Customers will be posting questions, viewing Knowledge articles, downloading warranties, opening tickets, and registering their recent purchases. Purchases are stored in a custom object. UC is considering using the Customer Service template for the site and External Apps license for the customers. Which limitation could cause a potential issue for UC?",
+    "options": [
+      "A. External Apps license does NOT allow self-registration.",
+      "B. External Apps license does NOT allow access to custom objects.",
+      "C. External Apps license does NOT allow access to cases.",
+      "D. External Apps license does NOT download documents out-of-the-box."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Which step denotes the completion of an Experience Cloud site setup?",
+    "options": [
+      "A. Setting up SSO",
+      "B. Activating the site",
+      "C. Assigning roles to users",
+      "D. Assigning profiles to users"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) has seen exponential growth in recent years. The incoming call volume to the support center has gone up exponentially as well, and is now reaching unmanageable levels. What should UMS consider to help the situation?",
+    "options": [
+      "A. Create a peer-to-peer forum using Self Service template.",
+      "B. Create a self service community using Customer Service template.",
+      "C. Create a smart queue router using Service Cloud template.",
+      "D. Create virtual support agents using Chat Bot template."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Which two statements regarding data categories are true? Choose 2 answers",
+    "options": [
+      "A. Child roles cannot see more data categories than their parent role. If the parent role's visibility changes, the child role's category visibility is reset to its parent's category visibility.",
+      "B. Customer Portal users and partner portal users inherit data category visibility settings of the role assigned to their account (owner) managers by default.",
+      "C. When a category is made visible to a user through custom settings or is made visible by default, its child and parent categories are not included.",
+      "D. Translated articles will not follow the master article data category. Therefore, translated articles can be assigned to a different data category."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers (UC) is implementing a community for its retailers. How can UC give retail store managers access to the records owned by their peers and subordinates?",
+    "options": [
+      "A. Put retail managers in a manager role.",
+      "B. Set OWD to public, and manage access via Apex Sharing.",
+      "C. Email retail managers best practices on how to manually share data.",
+      "D. Give retail managers Super User access."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "The Salesforce Administrator at Ursa Major Solar is trying to create a partner user for their Partner Community that was built using Salesforce Experience Builder. However, the admin is not able to create it from the contact record. What could be two reasons causing this issue? Choose 2 answers",
+    "options": [
+      "A. The Salesforce Administrator is not assigned a role in Salesforce.",
+      "B. The Salesforce Administrator is not a member of the Partner Community",
+      "C. The account record associated with the contact record is not enabled as a partner.",
+      "D. The Salesforce administrator is not marked as a delegated administrator on the partner account."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Ursa Major Solar would like to expose the custom object SolarPanels to its customer portal. This particular object contains 150 fields, and a majority of the fields are technical codes and internal information. How should the administrator limit the fields available in the customer portal?",
+    "options": [
+      "A. Utilize CSS overrides to hide unwanted fields.",
+      "B. Create a page variation for the customer portal to hide unwanted fields.",
+      "C. Use Field-Level Security to remove access to the unwanted fields.",
+      "D. Utilize the Developer Console with coding to hide unwanted fields."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "No More Homelessness (NMH) and DreamHouse Realty (DR) are working to provide free housing to low-income seniors. Social workers at NMH need to access records owned by realtors at DR. What should the Experience Cloud consultant recommend for record sharing?",
+    "options": [
+      "A. Role Hierarchy",
+      "B. Sharing Set",
+      "C. Sharing Rule",
+      "D. Super User"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "To which three objects can the Partner Super User access be applied? Choose 3 answers",
+    "options": [
+      "A. Opportunities",
+      "B. Accounts",
+      "C. Cases",
+      "D. Custom Objects",
+      "E. Campaigns"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "DreamHouse Realty (DR) is designing a digital experience for its global real estate team. The realtors will need access to Knowledge, reports and dashboards, and Leads coming in from the website. Leads are converted to Opportunities by an internal DR deal desk. Which license type meets this requirement?",
+    "options": [
+      "A. Customer Community Plus",
+      "B. Customer Community",
+      "C. Partner Community",
+      "D. Channel Account"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) is planning to create a portal for its global partner network. Users will be assigned a Partner Community license and a role. Which two things should UC keep in mind when setting up partner roles? Choose 2 answers",
+    "options": [
+      "A. Role Hierarchy can only be used if all objects have external OWD set to Private.",
+      "B. The default limit for the number of roles for portals is 50,000 per org.",
+      "C. Unused roles can be deleted.",
+      "D. Once created, roles cannot be deleted."
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Dreamscape Flowers recently launched three Experience Cloud sites for North America, Europe, and Asia Pacific regions. The Community managers have installed the Salesforce Communities Management package and are getting useful insights on adoption and engagement. During the Community managers' weekly meeting, the Community manager for Europe mentioned that the preconfigured Insights reports cannot be used for their Experience Cloud site. What is the reason for this issue?",
+    "options": [
+      "A. The Community manager for Europe does not have System Administrator privileges.",
+      "B. The preconfigured Insights reports need to be modified to meet GDPR requirements.",
+      "C. The Experience Cloud site for Europe is not using Chatter which is needed to use the preconfigured Insights reports.",
+      "D. The Experience Cloud site for Europe has more than a million users."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar is creating an employee experience portal. Using audience targeting, how should the Experience designer set it up so that different pages in the portal appear to different departments and roles within those departments?",
+    "options": [
+      "A. By using Location criteria and specifying which IP address applies to each department and domain",
+      "B. By using Profile criteria and selecting the Service profile",
+      "C. By using Domain criteria and creating custom domains for each department or role to access the portal",
+      "D. By using User criteria and selecting appropriate user fields on CRM objects"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers is looking to onboard three new partners to the community.\n* Each partner should have a branded experience containing their colors and logo.\n* Gold and silver partners should have access to the Leads inbox component, but Bronze partners should not.\n* Bronze partners should not have access to the Leads tab.\nHow should an administrator solve for these requirements?",
+    "options": [
+      "A. Create branding sets, audience targeting, and navigation menu targeting.",
+      "B. Create branding sets, audience targeting and a custom Navigation menu component.",
+      "C. Create a separate community for each partner with audience targeting.",
+      "D. Create branding sets, a separate page variation for each partner, and a custom Navigation Menu component."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks wants to allow site users to tag site content with custom tags or member-created topics. Which two permissions must be enabled for site users in Setup to accomplish this? Choose 2 answers",
+    "options": [
+      "A. Create Topics",
+      "B. Assign Topics",
+      "C. Tags Allowed",
+      "D. Member Can Access Topics"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "DreamHouse Realty recently created a site for potential buyers. The content is organized using topics. Where can site users go to find out how current and popular a topic is?",
+    "options": [
+      "A. Trending Topics Channel",
+      "B. Collaboration Dashboard",
+      "C. Topic's detail page",
+      "D. Content Management Report"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Bloomington Caregivers (BC) wants to share Covid-19 related information with all site visitors, including unauthenticated users. Which three things should BC keep in mind about unauthenticated or guest user access? Choose 3 answers",
+    "options": [
+      "A. Guest user external organization-wide default are always set to Private.",
+      "B. Guest user can't access records via manual sharing",
+      "C. Guest user can't records via manual existing records",
+      "D. Guest user can't be members of public groups or queues.",
+      "E. Guest user external organization-wide defaults are always set to Public."
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Get Cloudy Consulting has decided to set up and create an Experience Cloud site where customers can create service tickets or chat live with agents. What is the first step the system administrator should take to create the site?",
+    "options": [
+      "A. Update organization-wide settings.",
+      "B. Enable Search Engine Optimization (SEO).",
+      "C. Enable Digital Experiences.",
+      "D. Configure the default login."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Dreamscape Flowers (DF) is planning to use Salesforce Partner Relationship Management (PRM) to manage partner lifecycle. DF is aware that Salesforce PRM can help with channel sales, lead distribution, and co-marketing with partners. Which other three features come standard with Salesforce PRM that DF can leverage without any code customization? Choose 3 answers",
+    "options": [
+      "A. Partner Value Score Matrix",
+      "B. Case Escalation",
+      "C. AI-Powered Knowledge Base",
+      "D. Partner Incentivization Map",
+      "E. Chat"
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "multiple": true
+  },
+  {
+    "question": "The system administrator at Dreamhouse Realty (DR) is giving Experience Builder access to two colleagues who will be responsible for creating and managing new microsites. One contributor needs to create and customize the site, but not publish it. The other colleague is tasked with adding contributors and publishing the final site. Which Experience Builder roles should the system administrator grant?",
+    "options": [
+      "A. Builder and Experience Admin",
+      "B. Experience Admin and Publisher",
+      "C. Viewer and Publisher",
+      "D. Publisher and Builder"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar would like the navigation menu in the customer portal to be vertical. Which two options make this possible? Choose 2 answers",
+    "options": [
+      "A. Edit the default navigation",
+      "B. Download an app from AppExchange",
+      "C. Fix the header's Position.",
+      "D. Write custom code"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "What is required when creating portal users through Just-in-Time (JIT) provisioning?",
+    "options": [
+      "A. FederationIdentifier",
+      "B. Organization_id",
+      "C. FirstName",
+      "D. User.Role"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) is about to launch a public site and is expecting very high traffic in certain regions. CK will be using Content Delivery Network (CDN). What should CK consider during the go-live phase to prevent usability issues?",
+    "options": [
+      "A. CK should provision and activate CDN in those regions where traffic is high.",
+      "B. CK should provision CDN in those regions where traffic is high and activate CDN where traffic is low.",
+      "C. CK should provision and activate CDN in those regions where traffic is low",
+      "D. CK should provision CDN in those regions where traffic is low and activate CDN where traffic is high."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "A consultant is in the process of designing the sharing and visibility model for Cloud Kicks' (CK) new hiking site built on Experience Cloud. The consultant knows that CK plans to use the Customer Community License type. What limitations should the consultant consider related to sharing and visibility for this license type?",
+    "options": [
+      "A. All site users that require access to certain records for certain objects have the proper Sharing set.",
+      "B. Any site users that require access to specific records have the proper Sharing Rule.",
+      "C. All site users that require access to all records across all objects have the proper Sharing Set.",
+      "D. All site users have the appropriate role assigned."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters would like to display a different Hero component on the Home page for United States and EMEA. How should an administrator accomplish this?",
+    "options": [
+      "A. Create a page variation for EMEA, configure the Theme, and include a different Hero component.",
+      "B. Create a page variation for EMEA, configure the flexible page layout, and include a different Hero component.",
+      "C. Use the same page variation for EMEA and include multiple targeted HTML components.",
+      "D. Use the same page variation for EMEA, include multiple Hero components, and target each component."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "What are three valid topic types? Choose 3 answers",
+    "options": [
+      "A. Featured Topic",
+      "B. Content Topic",
+      "C. Trending Topic",
+      "D. Navigational Topic",
+      "E. Standard Topic"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Which three considerations should be made when using Criteria-Based Audiences? Choose 3 answers",
+    "options": [
+      "A. Components in the template header and footer sections cannot be assigned to an audience.",
+      "B. Salesforce must be contacted if you need to use the domain criteria in sandbox or Developer Edition orgs.",
+      "C. Up to 2,000 audiences can be created.",
+      "D. Domain criteria are not available in sandbox or Developer Edition orgs.",
+      "E. Record Type criteria cannot be assigned to a component."
+    ],
+    "correct": [
+      0,
+      3,
+      4
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Bloomington Caregivers (BC) has created a customer Experience site using Experience Cloud that gives customers the ability to pay bills, manage appointments, and open cases with support. BC also has a partner Experience site on Experience Cloud. The company's leadership has now decided to extend access to the customer Experience site to its partners and internal Salesforce users so they can collaborate more effectively. What is the recommended way to add partners and internal users to the customer Experience site?",
+    "options": [
+      "A. Create business accounts for partners and internal users, enable the accounts as customers, and then create users under these accounts by creating contacts.",
+      "B. Configure SSO between the partner site and customer site so partners get access. Also configure SSO between internal org and the customer site so internal users get access to the customer site.",
+      "C. Add the existing partner profiles and internal user profiles to the customer Experience site; this will automatically give users access to the customer site.",
+      "D. Enable the partner accounts and the internal accounts as customers; the users under these accounts will then automatically gain access to the customer site."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "The Cloud Kicks (CK) site administrator is onboarding a new partner to its Experience Cloud site. They have created the partner as an Account, added the required Contacts, and ensured that the Welcome Email selection is checked. However, upon review, the site administrator has found that none of the partner users were able to register. What should the site administrator do to ensure they are able to set up partner users correctly?",
+    "options": [
+      "A. Double-check that the partner profile has been added to the CK site.",
+      "B. Ensure that the Account has been enabled as a partner Account.",
+      "C. Double-check that the provided email addresses are correct.",
+      "D. Ensure that the Contacts under the Account are enabled as partner users."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters has an Experience Cloud site using the Customer Service template. They have noticed that many questions take a long time to receive a response or go completely unanswered. Which functionality would allow questions to get internal visibility?",
+    "options": [
+      "A. Enable Escalate to Case.",
+      "B. Limit the number of questions posted per day.",
+      "C. Tell users to submit a case for unanswered questions.",
+      "D. Create moderators for each topic."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) would like to render a header and footer from an external content management system into its customer portal. Which feature should UMS use to accomplish this?",
+    "options": [
+      "A. Developer Console",
+      "B. Compact Header Properties",
+      "C. Rich Content Editor",
+      "D. CMS Connect"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) would like to display a collection of news articles it has added to a workspace in Salesforce via a CMS Collection in its customer portal. Where should UMS create the CMS collection before configuring the CMS Collection component in Experience Builder?",
+    "options": [
+      "A. Administrator in Workspaces",
+      "B. Content Management in Workspaces",
+      "C. Community Setting",
+      "D. Branding Sets"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Which three permissions are included for a delegated administrator? Choose 3 answers",
+    "options": [
+      "A. Create and edit external user records.",
+      "B. Manage object access for external users.",
+      "C. Add external users to multiple accounts.",
+      "D. Generate new passwords for external users.",
+      "E. Manage permissions sets for external users on their account."
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Dreamscape Flowers is looking to launch a public site for its current customers and prospects. Which three actions are performed automatically when a site is created in Experience Cloud? Choose 3 answers",
+    "options": [
+      "A. Creation of a guest role",
+      "B. Creation of moderation criteria that are applied only to guest users",
+      "C. Creation of a guest profile",
+      "D. Creation of sharing mechanisms that are available only to guest users",
+      "E. Creation of a guest user record"
+    ],
+    "correct": [
+      0,
+      2,
+      4
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) is considering how to manage its accounts for the B2B portion of its business. NTO uses person accounts for its B2C business, and business accounts with related contacts for its B2B business. NTO has several B2B customer accounts that are very large. These accounts have child accounts that represent departments and opportunities at the department level that will need to be visible to users at the parent account level. NTO has Customer Community Plus licenses. How should NTO manage its accounts in its Partner Community?",
+    "options": [
+      "A. Extend the Standard Role Hierarchy setting departments as child accounts.",
+      "B. Enable the External Account Hierarchy setting departments as child accounts.",
+      "C. Use the Business Accounts and Contacts with Sharing Sets to grant additional record access as needed.",
+      "D. Since NTO has person accounts, it cannot use the External Account Hierarchy and will need to use groups and sharing rules to grant the required record access."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) is planning to launch a public site. The site will contain a variety of digital content, including static content as well as dynamic content. CK is planning to use Content Delivery Network (CDN). Which statement is true about using CDN with Experience Cloud?",
+    "options": [
+      "A. CDN can help consistency by attaching content timestamps as key-value pairs to both static and dynamic content.",
+      "B. CDN can help availability by allowing remote cloning for dynamic resources.",
+      "C. CDN can help performance by caching public resources.",
+      "D. CDN can help reliability by allowing local cloning for static resources."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) is building a portal for its premium B2B customers. Customers will be able to access their account information, open cases, download NDAs, and create dashboards. Which user license allows UMS to meet these requirements?",
+    "options": [
+      "A. Customer Community",
+      "B. Channel Account",
+      "C. Commerce Portal",
+      "D. Platform Portal"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Bloomington Caregivers (BC) intends to launch a company-wide project to create personalized experiences for its providers, vendors, installers, and patients. BC's business processes and workflows follow industry standards and common practices, mostly driven by compliance and regulatory mandates. What should BC look closely into during the evaluation phase?",
+    "options": [
+      "A. Lightning Bolt solutions",
+      "B. Community Connect",
+      "C. Digital Experience framework",
+      "D. SDLC (Software Developer Life Cycle) for Experiences"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar would like to use three Record Detail components on a page to display object details for the Account, Case, and Opportunity objects for the user who is logged in to the company's portal. When they drop the components on the page, they are not getting the desired results. What is causing this issue?",
+    "options": [
+      "A. The Record Detail component populates the recordID associated with the object for the page template, so this component will not work for this use case.",
+      "B. The Record Detail component populates the record associated with the object for the page template so this component will only work on the Home page template",
+      "C. The Record Detail component is a custom component and was not configured correctly",
+      "D. The Record Detail component will only show record details for the Case object."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) has a Partner Community with an External Account hierarchy. The Number of Partner Roles is set to two with the roles defined as Partner Manager and partner user. If CK has a Partner user at a child account that creates a case, who will have access?",
+    "options": [
+      "A. The Partner user who created the case those in the Partner Manager role above them, and those in the Partner manager role in the Partner account",
+      "B. The Partner user who created the case, their peers in the Partner user role, those in the Partner manager role above them, those in the Partner user role in the partner account, and those in the partner Manager role in the parent account.",
+      "C. The partner user who created the case, their peers in the partner user role, those in the partner Manager role above them, and those in the Partner Manager role in the parent account.",
+      "D. The partner User who created the case, those in the partner Manager role above them, those in the Partner user role in the parent account, and those in the partner manager role in the parent account."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) has a B2C customer department that uses person accounts to track and manage all B2C customers. UC has set up a B2C site using Salesforce Experience Cloud. The VP of B2C business wants to enable self-registration on the portal so customers can create their own user accounts. What should the Experience Cloud consultant at UC recommend so that the new users self-registering on the B2C site are captured as person accounts in Salesforce?",
+    "options": [
+      "A. Create a custom self-registration page and Apex handler that creates a person account for each user self-registering on the portal.",
+      "B. Use the standard self registration configuration under Experience Workspace and leave the default Account field empty.",
+      "C. Use the standard self-registration configuration under Experience Workspace that assigns users to a default business account, and then build a trigger on Account to create person accounts for each user.",
+      "D. Restrict the Account record type access to Person Account record type only for the Site Guest User, so any account created is by default a person account."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) is automating its business processes using Salesforce. UMS wants its Platinum partners to be able to approve installation projects and deals. In which two ways can UMS accomplish this? Choose 2 answers",
+    "options": [
+      "A. Assign external users as approvers on records and create a digital experience for those users.",
+      "B. Assign external users as the co-owners on records and create a digital experience for those users.",
+      "C. Add external users directly to approval queues and create a digital experience for those users.",
+      "D. Assign external users Super User access on records and create a digital experience for those users."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Cloud Kicks (CK) is in the process of updating and retiring multiple Experience Cloud sites on its one org. What should CK consider before taking action as it inactivates and brings on new sites?",
+    "options": [
+      "A. Each org can have up to 100 Experience Cloud sites; preview sites don't count toward that limit.",
+      "B. Each org can have up to 100 Experience Cloud sites; preview sites count toward that limit but inactive sites do not.",
+      "C. Each org can have up to 100 Experience Cloud sites; active, preview, and inactive sites all count toward that limit.",
+      "D. Each org can have up to 100 Experience Cloud sites as long as they are active."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Dreamscape Flowers (DF) is evaluating Salesforce Partner Relationship Management (PRM) to help improve its current channel sales performance. In what two ways can Salesforce PRM help DF accelerate channel sales? Choose 2 answers",
+    "options": [
+      "A. By automating partner entitlement assignment in Channel sales teams",
+      "B. By automating partner tiering in Channel sales hierarchy",
+      "C. By automating partner lead routing",
+      "D. By automating quoting with Salesforce CPQ"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers (UC) maintains multiple customer-facing sites, but only one profile for all customer users. No customer has access to more than one site. Which two steps should the UC admin take to grant access to each customer? Choose 2 answers",
+    "options": [
+      "A. Select a permission set for a given site.",
+      "B. Edit the applicable user profile.",
+      "C. Create a permission set.",
+      "D. Select the profile for a given site."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Which three fields are required when creating Experience Cloud users using Data Loader? Choose 3 answers",
+    "options": [
+      "A. Profile Id",
+      "B. First Name",
+      "C. Role Id",
+      "D. Profile Name",
+      "E. Currency"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "AW Computing is using the Build Your Own (LWR) template to create a site for its customers. The site will showcase blog posts written by AW Computing thought leaders. Which component should the site creator use to dynamically populate the site with blog posts as new ones are added?",
+    "options": [
+      "A. CMS Connect (JSON)",
+      "B. CMS - Single",
+      "C. Grid component with CMS Collections",
+      "D. Grid component with list views"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Get Cloudy Consulting wants to leverage Metadata API for migrating changes between environments. What are the three key features of Metadata API? Metadata API might require manual migration for changes that involve unsupported settings and features.",
+    "options": [
+      "A. Metadata API is ideal when multiple work streams are involved.",
+      "B. Metadata API can be used programmatically as well as declaratively.",
+      "C. Metadata API is ideal for when the changes are complex.",
+      "D. Metadata API supports migrating all Communities settings and features."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "The mission of No More Homelessness (NMH) is to help every homeless person in the best possible manner through its Experience Cloud site. NMH's site manager wants to set up search engine optimization (SEO) to ensure NMH's public Experience Cloud site is visible to search engines. Which two practices does the site manager need to do to ensure SEO is implemented successfully? Choose 2 answers",
+    "options": [
+      "A. Check whether a custom robots.txt file to control indexing has been created.",
+      "B. Check whether the Experience site is public and activated.",
+      "C. Check whether the SEO Institute has provided the approval for the site with end date.",
+      "D. Check whether manual sitemap refresh happens on the last day of every month."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers (UC) has a business model that involves B2C as well as B2B customers. A group of B2B customers has recently signed a contract with UC that would allow them to start working with the UC Support team in resolving low-severity B2C customer issues. How should UC use Experience Cloud to accomplish this goal?",
+    "options": [
+      "A. Create a digital experience for B2C customers and B2B customers, and use the internal CRM app for employees.",
+      "B. Create a single digital experience for B2C customers, B2B customers, and employees.",
+      "C. Create a digital experience for B2B customers, a partner portal for B2B customers, and use the internal CRM org for employees.",
+      "D. Create a digital experience for B2C customer and employees, and another one for B2B customers and employees."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) has a customer portal so that customers can manage their shipping. UC has several sharing rules in place and leverages the External Account Hierarchy to assist with data access. One of UC's large customers, Cloud Kicks, has recently acquired Northern Trail Outfitters. Sales wants to merge these two accounts, but they are getting an error. What could be the cause of the error?",
+    "options": [
+      "A. Accounts with active Experience Cloud users cannot be merged with another account.",
+      "B. The user trying to merge the accounts does not have the Merge Portal Roles permission.",
+      "C. The user trying to merge the accounts does not have the System Administrator profile.",
+      "D. Accounts used in an External Account Hierarchy cannot be merged with another account."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters has created a microsite digital experience for its Gold-Level VIP customers. The digital experience is not yet active. The community manager would like to send welcome emails on a specific day, which include a promotion for participating in the community. In which order should the community manager perform activation steps?",
+    "options": [
+      "A. Add available profiles and permission sets to the Admin Workspace, enable Contacts as community users, set welcome emails to Enabled, and set the community to Active.",
+      "B. Set the Community to Active, add available profiles and permission sets to the Admin Workspace, enable Contacts as community users, and set welcome emails to Enabled.",
+      "C. Publish the community, which will send out the welcome emails.",
+      "D. Set the community to Active, add available profiles and permission sets to the Admin Workspace, and create a process to send the welcome emails."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Which component can be embedded into an Experience Cloud site to start conversations with customers using the channels they prefer?",
+    "options": [
+      "A. Channel Menu",
+      "B. Chat",
+      "C. Service Your Way",
+      "D. Service Console"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "The system administrator at Get Cloudy Consulting is trying to import Customer Portal users to the newly created Experience Cloud. However, the import failed. What could be two reasons for this failure? Choose 2 answers",
+    "options": [
+      "A. The portal role record has not been created.",
+      "B. The portal profile record has not been created.",
+      "C. User records are missing.",
+      "D. Contact records have not been created."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) would like to create a public Knowledge base for the general public to be able to view articles, manuals, and FAQs. Which template should NTO select when building its site?",
+    "options": [
+      "A. Partner Central",
+      "B. Help Center",
+      "C. Customer Account Portal",
+      "D. Customer Service"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) would like authenticated Experience Site users to see cases, quotes, contracts, and Knowledge articles appear in search results, but the Search Results component is only returning Knowledge articles. How should UMS configure its search results to yield the desired results?",
+    "options": [
+      "A. In Salesforce Setup, under the Experience Site users' profile, adjust the system permissions to allow for multiple objects in search results.",
+      "B. On the Search page, switch the Search Results component with Global Search Results and select the appropriate objects in the property editor.",
+      "C. On the Search page, select the appropriate objects in the property editor for the Search Results component.",
+      "D. On the Home page, in the property editor for the Hero component, adjust the Hero Type to \"Call to Action\" instead of \"Search\"."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks has noticed its new Experience Cloud site is taking a long time to load. Which tool should the system administrator use to troubleshoot the problem?",
+    "options": [
+      "A. Salesforce Community Page Optimizer",
+      "B. Lightning Page Maximizer",
+      "C. Experience Cloud Performance Profiler",
+      "D. Cloud Network Optimization Bolt"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "No More Homelessness (NMH) recently launched a public site. The Support team has received feedback that some of the articles aren't showing up in the search results for unauthenticated or guest users. How can NMH ensure that articles are shared with all guest users?",
+    "options": [
+      "A. Select \"Visible in Public Knowledge Base\" at the article level.",
+      "B. Create a custom permission set for Public access.",
+      "C. Select \"Public\" organization-wide default for the article type at the org level.",
+      "D. Create a custom profile for Public access."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) is using the Customer Account Portal template where both customers and employees can log in to view information about the company. UMS would like the Home page to showcase internal resources at the top for its employees, and would like self-help resources to be available for logged-in customers. UMS wants to exclude employee resources from the layout of the Home page when customers are logged in. Which functionality should UMS utilize to showcase the Home page in different ways?",
+    "options": [
+      "A. Case Feeds",
+      "B. Page Variations",
+      "C. Sharing Sets",
+      "D. Developer Console"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) wants to create a do-it-yourself site for its existing and prospective customers. The site will contain articles, manuals, and FAQs. Users will be able to ask questions and answer other users' questions on the site. Which two Experience Cloud features should UC focus on as it starts building out the site? Choose 2 answers",
+    "options": [
+      "A. Public Site Connect",
+      "B. Document Library Model (DLM)",
+      "C. Guest user and public access settings",
+      "D. Content Delivery Network"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Northern Trail Outfitters has a network of resellers who are Partner Community users. One of the resellers has requested that their parent company get View access to cases created by their child companies. Which functionality will meet the requirement best?",
+    "options": [
+      "A. Manually share cases.",
+      "B. Move users who need case access to a higher level in the Role Hierarchy.",
+      "C. Configure an External Account Hierarchy.",
+      "D. Create a Sharing Set for the Account."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) has been using Salesforce to manage its sales and service processes. UC also has an Experience Cloud site to interact with its customers. UC has now acquired Cloud Kicks (CK) Retail to grow its business. CK also uses Salesforce and a self-service site built on Experience Cloud to allow its customers to log support requests. UC now wants its customers to be able to use CK's self-service site so they can have a more integrated experience. What should an Experience Cloud consultant recommend so that UC's customers can log in to CK's site?",
+    "options": [
+      "A. Create separate user account for UC customer in CK's Experience Cloud site, since SSO cannot be established between two Experience Cloud sites.",
+      "B. Use a third-party identity provider to establish SSO between the two Experience Cloud sites, since Salesforce can only be used as a service provider.",
+      "C. Establish SSO between the two Experience Cloud sites by using one org as an identity provider and the other org as a service provider.",
+      "D. Create custom Apex handlers using login method from site class to sign in users from one community to the other."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "No More Homelessness (NMH) is about to create a public site for volunteers where they will be able to sign up for volunteering opportunities at local events. Each registration will result in a record being created for a custom Event Registration object. Which three considerations should NMH keep in mind for records created by guest users? Choose 3 answers",
+    "options": [
+      "A. Queues cannot be assigned as owners of records created by guest users.",
+      "B. When possible, one should create and assign queues as owners of records created by guest users.",
+      "C. Setting the default owner for records created by guests is an option in Experience Cloud sites.",
+      "D. Default owner does not need Read/Write access to view the records created by guest users.",
+      "E. Any active user in an org can be assigned as the default owner of records created by guest users."
+    ],
+    "correct": [
+      0,
+      2,
+      4
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers (UC) is looking to create a site that supports channel sales, leads distribution, and deal registration. Which template should UC select?",
+    "options": [
+      "A. Customer Account Portal",
+      "B. Help Center",
+      "C. Partner Central",
+      "D. Build Your Own"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) is evaluating Salesforce Partner Relationship Management (PRM) to help improve its current channel sales performance. In which two ways can Salesforce PRM help UMS accelerate channel sales? Choose 2 answers",
+    "options": [
+      "A. Enable partner lead routing",
+      "B. Automate partner entitlement assignment in Channel Sales teams",
+      "C. Extend automated quoting capabilities to partners",
+      "D. Use partner tiering in channel sales hierarchy"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers has recently launched a site for its retailers. Retailers are able to collaborate with other retailers around topics; however, retail managers aren't able to see records owned by their peers and subordinates. What should be done to resolve the issue?",
+    "options": [
+      "A. Retail managers need to be put in the executive role in the Role Hierarchy.",
+      "B. Retail managers need to be given Super User access.",
+      "C. A Sharing Rule needs to be created.",
+      "D. A Sharing Set needs to be created."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "How can Sharing Sets be used to share records with Customer Community users?",
+    "options": [
+      "A. Create one Sharing Set and add the objects to share in the Sharing Set.",
+      "B. Create one Sharing Set, select the \"All Objects\" option for the Sharing Set, and add the Customer Community profiles to the Sharing Set.",
+      "C. Create one Sharing Set and use a Sharing Rule to share records with users in the Sharing Set.",
+      "D. Create one Sharing Set per object and add the Customer Community profiles to each Sharing Set."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks has packaged its Customer Support Community. The community includes navigation menu items that link to standard and custom objects. Which two points should the Experience Cloud consultant consider when reviewing the package? Choose 2 answers",
+    "options": [
+      "A. Custom list views for custom objects are not included as dependencies.",
+      "B. Custom list views for custom objects are included as dependencies.",
+      "C. Custom list views for standard objects are not included as dependencies.",
+      "D. Custom list views for standard objects are included as dependencies."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Northern Trail Outfitters is looking to implement a public Knowledge base. The company has 1,000 articles stored in an external system. Some of the articles are more than 2 years old. What should a consultant recommend to optimize the public knowledge base?",
+    "options": [
+      "A. Manually add the top performing articles to Salesforce and select Authenticated Sites as the Channel.",
+      "B. Bulk-import all articles to Salesforce and archive duplicate and outdated articles.",
+      "C. Manually add the top performing articles to Salesforce and select the Public Knowledge Base channel.",
+      "D. Bulk-import the top performing articles to Salesforce and select the public knowledge base channel."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers is looking to build a new self-service site. Users will post questions, read Knowledge articles, and view case reports. Users will not be registering deals or participating in any other sales activity. Which external user license meets these requirements?",
+    "options": [
+      "A. Authenticated Service Site User",
+      "B. External Community Plus",
+      "C. External Identity",
+      "D. Customer Community Plus"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) maintains multiple customer-facing sites, but only one profile for all customer users. No customer has access to more than one site. Which step should the UC system administrator take to grant customers access to the appropriate site?",
+    "options": [
+      "A. Enable the Customer Identity profile or permission set.",
+      "B. Assign the profile to the site membership.",
+      "C. Create and assign a permission set to the users and site.",
+      "D. Add user to the All Customer Portal Users public group."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) uses a third party to manage low-severity tickets using its legacy system. Sometimes, third-party agents have to create cases on behalf of UMS customers. Which user licenses should the implementation practitioner recommend for third-party staff?",
+    "options": [
+      "A. Partner Community",
+      "B. Customer Identity",
+      "C. Customer Community Plus",
+      "D. Customer Community"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "The Experience Cloud manager has been asked to ensure that a Knowledge article is visible to internal Salesforce users, unauthenticated visitors to the site, and third-party authenticated users. Which two settings need to be configured on the draft article before it is published? Choose 2 answers",
+    "options": [
+      "A. Visible to Partner",
+      "B. Visible in Public Knowledge Base",
+      "C. Visible to Employee",
+      "D. Visible to Guest User"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "A consultant needs to leverage ExperienceBundle for a deployment but is unable to view it. What is the most likely cause for this issue?",
+    "options": [
+      "A. The experience has not yet been published.",
+      "B. A change set containing the Network needs to be deployed.",
+      "C. The \"Enable ExperienceBundle Metadata API\" setting needs to be checked.",
+      "D. A custom Experience template needs to be created."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers has implemented Chat, but agents are complaining that they have to capture several pieces of information before being able to service the customer. What should an administrator do to capture information upfront on the Experience site?",
+    "options": [
+      "A. Create a flow for customers to fill out before initiating Chat.",
+      "B. Enable Chat for only authenticated users and pass the user's information on hidden fields.",
+      "C. Deploy a unique chat per topic.",
+      "D. Create a pre-chat form to fill out before initiating Chat."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) works with a large retailer network. UC wants these retailers to start registering deals and work with UC to convert them into sales. Which user license should the Experience Cloud consultant recommend?",
+    "options": [
+      "A. Partner Community Plus",
+      "B. Partner Community",
+      "C. Platform Portal",
+      "D. Commerce Portal"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar wants to give customers the ability to add authorized users to view usage, billing, and payment history. Which permission should be granted to customers to add authorized users?",
+    "options": [
+      "A. Delegated External User Administrator",
+      "B. View and Manage Users",
+      "C. Modify All for Usage, Billing, and Payment History",
+      "D. View Content in Portals"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "By defining roles, permission sets, or profiles, Knowledge article visibility can be controlled by using which functionality?",
+    "options": [
+      "A. Data Category Visibility",
+      "B. Content Management",
+      "C. Automatic Topic Assignment",
+      "D. Org-Wide Defaults"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "An administrator for Cloud Kicks wants to create a new partner user for an existing site. Which step does the administrator need to perform right before providing user details and saving the user record?",
+    "options": [
+      "A. Click \"Manage Partner User\" on the Contact detail page, then click \"Enable Customer User\".",
+      "B. Click \"Manage Partner User\" on the Account detail page, then click \"Enable Partner User\".",
+      "C. Click \"New\" on the User Setup page in Lightning Experience.",
+      "D. Click \"Manage External User\" on the Contact detail page, then click \"Enable Partner User\"."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) wants to build a product registration site to allow guest users to register a product. The functionality will involve a multi-step flow. How should UC enable the guest user to run the flow?",
+    "options": [
+      "A. Assign a single screen to multi-step flow and give the guest user access via page layout.",
+      "B. Save the flow with the \"System Context Without Sharing—Access All Data\" option.",
+      "C. Set the \"Enable Lightning Flows for Guest User\" toggle option to ON in Setup.",
+      "D. Convert multi-step flow into individual flows and give the guest user access to each flow separately."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) is planning to introduce a User Acceptance Testing (UAT) process to ensure quality. UAT will take place in Partial and Full sandboxes. CK has also set up the Salesforce content Delivery Network (CDN) for its domain in production environment. What should CK keep in mind about salesforce CDN?",
+    "options": [
+      "A. Salesforce CDN is only supported in Full sandbox environments.",
+      "B. Salesforce CDN is not supported in sandbox environments.",
+      "C. Salesforce CDN is only supported in Developer sandbox environments",
+      "D. Salesforce CDN is supported in all sandbox environment"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "A consultant is asked to set up a new experience using the Customer service template. The articles from an existing knowledge base must be exposed in the new site. What are the two ways the consultant should associate the articles with topics? Choose 2 answers",
+    "options": [
+      "A. Select the appropriate topics on the Knowledge tab within Lightning Experience.",
+      "B. Allow guest users to tag displayed articles with relevant topics on a public page.",
+      "C. Establish automatic topic assignment of topics to specified data categories within WorkSpaces.",
+      "D. Manually add one or more topics to each article within Workspaces."
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Which component informs support agents working in the Service Console what actions a customer has taken on an Experience site?",
+    "options": [
+      "A. Experience Tracker",
+      "B. Customer Insights",
+      "C. Community View",
+      "D. Einstein Customer"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) has hired UX designers to help improve brand recognition and has a new style guide it needs to implement to unify branding across all of its Experience sites. What should UC do to accomplish this?",
+    "options": [
+      "A. Create a custom theme to apply to all Experience sites.",
+      "B. Reference a shared Bootstrap CSS file in all of the sites.",
+      "C. Create a custom template to apply to all Experience sites.",
+      "D. Send the style guide to Experience managers to implement."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) wants to use its existing single sign-on (SSO) Identity Provider with its new Experience Cloud site. CK wants to use the Just-in-Time Provisioning feature for Experience Cloud. Which value is required in the user type?",
+    "options": [
+      "A. Standard",
+      "B. Username",
+      "C. Entity ID",
+      "D. Federation ID"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) is a conglomerate with various lines of business operating worldwide. UC helps finance crop research, provides insurance services to coffee growers, and manufactures specialized coffee machines and other products. UC also has a franchise unit to help grow its franchise business worldwide. UC is planning to build multiple portals and sites to support its various lines of business. What two points should UC keep in mind when selecting a template for these sites and portals? Choose 2 answers",
+    "options": [
+      "A. Industry-specific Lightning Bolt solutions are available today but not templates.",
+      "B. Insurance Agent Portal template becomes available once Financial Services Cloud is correctly set up in an org.",
+      "C. Industry-specific templates are available today but not Lightning Bolt solutions.",
+      "D. Industry-specific templates as well as Lightning Bolt solutions are available today."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers is planning to build a community where customers will be able to view Knowledge articles and chat live with a support agent. What should the administrator use to configure the chat functionality?",
+    "options": [
+      "A. Experience Builder and Chatter",
+      "B. Service Console and Service Channel",
+      "C. Chat Agent Guided Setup Flow and Service Console",
+      "D. Service Channel and Chatter"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Insightopia's Experience Cloud site went live on the first day of the last month. The launch has been very successful, and the number of community members has reached the first milestone of 10,000. The Experience Cloud site manager wants to implement gamification methods to increase engagement and adoption. What should be the recommended approach for implementing gamification?",
+    "options": [
+      "A. Use the Missions feature to assign badges to members automatically.",
+      "B. Use the Einstein game mechanics feature for implementing gamification.",
+      "C. Build flows to implement gamification for community members.",
+      "D. Organize a community event to get ideas for implementing gamification."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters has configured chat so customers can quickly get answers to their questions by chatting with an agent while browsing the Experience site. How should an administrator embed the chat window in an Experience site?",
+    "options": [
+      "A. Add the Embedded Service component to Builder pages.",
+      "B. Create a custom component using the Embedded Service API.",
+      "C. Configure the Embedded Service connector.",
+      "D. Create an Embedded Service quick action."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Partners at Universal Containers (UC) have given feedback that it takes too long for administrators to create new users or reset passwords for partner employees. What should be done to help UC with user management?",
+    "options": [
+      "A. Recommend partners share user credentials.",
+      "B. Delegate external user administration.",
+      "C. Implement a limit on new users and password resets.",
+      "D. Create a new user form that automatically triggers a process to create a user."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "DreamHouse Realty (DR) recently created a site for potential buyers. DR has a rich knowledge base organized in data categories and now plans to make those Knowledge articles available to site users. Which two steps does DR need to take in order to ensure that new articles show up in the site on an ongoing basis without manual intervention? Choose 2 answers",
+    "options": [
+      "A. Map articles to Content Topics.",
+      "B. Map topics to data categories.",
+      "C. Enable \"Share on Sites\" setting.",
+      "D. Enable \"Automate Topic Assignment\" setting."
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Ursa Major Solar (UMS) will be creating a partner portal to distribute leads to partners. Partners will also be able to create their own leads in the portal. UMS has decided to use Partner Central template. Which three steps should UMS take at a minimum in order to meet the requirement?",
+    "options": [
+      "A. Create a Lead Process for Lead Distribution",
+      "B. Create a Lead Queue for Lead Distribution.",
+      "C. Enable \"Allow External Creation\" in Digital Experience settings",
+      "D. Configure Lead Creation and Lead Distribution inside PRM Workspace."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Ursa Major Solar created a public knowledge base where both authenticated customers and unauthenticated guest users can view Knowledge articles as a self-service option to troubleshoot issues. When creating a Knowledge article, which checkbox should be selected so that all users can view the articles?",
+    "options": [
+      "A. Visible to Partner",
+      "B. Visible to Customer",
+      "C. Visible to Public Knowledge Base",
+      "D. Visible to Anyone"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "The system administrator at Cloud Kicks (CK) has deactivated their Experience Cloud site to do some maintenance and cleanup. How should the administrator ensure that CK customers do NOT receive a welcome email when the site is once again active?",
+    "options": [
+      "A. Use the new Service Not Available (SNA) feature.",
+      "B. Use Data Loader to remove all members' email addresses.",
+      "C. Disable the Send welcome email checkbox for the site.",
+      "D. Remove all profiles from the site's membership and add them again after the site is activated."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) has a discussion thread on its Experience Cloud site for customers to provide feedback on the company's latest product release. To help ensure new members understand what the discussion thread is meant for and to monitor their first posts, UMS would like to approve the first post of any new member who has joined within 7 days or less. What is needed to configure this?",
+    "options": [
+      "A. Create a moderation rule with the appropriate content criteria.",
+      "B. Create a Community moderator with Delete permissions.",
+      "C. Create a Community moderator with Approval permissions.",
+      "D. Create a moderation rule with the appropriate member criteria."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) is launching a new public marketing site. The company expects a large volume of traffic and wants to ensure its site performs well. CK also wants repeat visitors to have the fastest browsing experience possible. What should CK do to get the best performing site?",
+    "options": [
+      "A. Schedule Apex jobs to push content to users' browser caches.",
+      "B. Use Next Best Action to predict what content to serve to the user's browser.",
+      "C. Disable Visualforce to make all pages switch to Lightning.",
+      "D. Enable and configure the Content Delivery Network so that public content is cached."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) is planning to create an HR help desk for its employees. IT recommends using Experience Cloud to build the HR help desk app What should NTO consider when building the HR help desk app?",
+    "options": [
+      "A. HR user profile is only available in Enterprise and Performance Editions with HR permission set license.",
+      "B. HR user profile is only available in Employee Cloud with Employee permission set license.",
+      "C. The HR help desk app can centralize Chatter from all related active Experience Cloud sites in the org.",
+      "D. The HR help desk app can centralize knowledge and self service in to one experience site."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) is using audience targeting to display pages and components to certain users based on their assigned audience. The New York City account contains multiple departments; all of which belong to that account. One of the page variations of the Home page of CK's Experience Cloud site is assigned to the New York City audience. CK also has a Rich Content Editor component within this Home page that is assigned only to the Legal Department audience. Who will be able to see the Rich Content Editor component?",
+    "options": [
+      "A. New York City audience members with the Legal Department sharing set",
+      "B. Members that are part of both the New York City audience and the Legal Department audience",
+      "C. All Cloud Kicks Experience Cloud site members",
+      "D. All New York City audience members."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "DreamHouse Realty (DR) plans to invite individuals from several new companies to its Broker Portal and would like to differentiate the user experience for each company. Which three options should the DR system administrator use to personalize the look and feel of the portal for each new brokerage? Choose 3 answers",
+    "options": [
+      "A. Branding Sets",
+      "B. Audience Sets",
+      "C. Page Variations",
+      "D. Audience Targeting",
+      "E. Partner User Roles"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) aims to provide personalization by encouraging its individual customers to self-register in its B2C Experience site. NTO is not looking to create a placeholder account. NTO Experience consultant has set up self-registration in its Login and Registration pages. NTO's site manager has configured the \"Allow external users to self-register\" option. NTO uses Customer Community Plus Licenses. Which two steps are needed to complete self-registration in NTO's Experience site? Choose 2 answers",
+    "options": [
+      "A. Ensure that the Account field is empty in the registration section.",
+      "B. Contact Salesforce Customer Support to enable Communities Self Registration Controller.",
+      "C. Ensure that the Contact field is empty in the registration section.",
+      "D. Contact Salesforce Customer Support to enable Person Accounts."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Cloud Kicks (CK) is planning to build a social intranet site as well as an HR help site for its employees using Experience Cloud. Most employees either work in sales or service and currently use Salesforce. Which user license should be recommended for CK's employees to access Experience Cloud sites?",
+    "options": [
+      "A. Salesforce Authenticated Site",
+      "B. Salesforce Unlimited",
+      "C. Customer Community",
+      "D. Platform Portal"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Dreamscape Flowers (DF) has a community for its flower growers. DF now wants to create communities for its franchisee network as well as direct B2C customers as part of a company-wide digital transformation. Other subsidiaries of DF are also undergoing digital transformation and are interested in setting up similar communities based on DF's approach. In what two ways can Lightning Bolt help DF accomplish this? Choose 2 answers",
+    "options": [
+      "A. Lightning Bolts can be distributed and reused.",
+      "B. Lightning Bolts can help reduce implementation time.",
+      "C. Lightning Bolts can help minimize licensing and provisioning cost.",
+      "D. Lightning Bolts can help organize, manage, and reuse digital content."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "DreamHouse Realty (DR) is switching to a franchise-based business model in order to grow its market share. Franchises as well as property appraisers at DR will need immediate access to a real estate opportunity in their area as soon as it crosses a threshold. What should the Experience Cloud consultant recommend for record sharing?",
+    "options": [
+      "A. Apex sharing",
+      "B. Sharing Set",
+      "C. Account Hierarchy",
+      "D. Sharing Rule"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Get Cloudy Consulting is implementing an equity management solution for one of its financial clients. The solution will enable the external independent financial researchers to collaborate with internal portfolio control staff in a private Chatter group. What should the Experience Cloud consultant recommend to meet the requirements for both personas?",
+    "options": [
+      "A. Give external researchers and internal staff access to the main org.",
+      "B. Create a portal for external researchers and give internal staff access to the portal.",
+      "C. Create a portal for external researchers and give internal staff access to the main org.",
+      "D. Create a portal for external researchers and create an app for internal staff."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "What are two ways a question can be escalated to a case? Choose 2 answers",
+    "options": [
+      "A. Manually by a moderator selecting \"Escalate to Case\" in the Feed",
+      "B. Manually by users commenting \"Escalate\"",
+      "C. Automatically via Case Assignment Rules",
+      "D. Automatically via Process Builder by meeting specified criteria"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Northern Trail Outfitters implemented a chatbot on its Experience site. Which three KPIs could be used to help understand the chatbot's impact on customer service? Choose 3 answers",
+    "options": [
+      "A. Number of lead records created",
+      "B. CSAT (Customer Satisfaction score)",
+      "C. Case deflection",
+      "D. Average Handle Time compared to Bot Session Time",
+      "E. Case Type by Issue"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "What are two Salesforce recommendations for setting up partner roles in large orgs? Choose 2 answers",
+    "options": [
+      "A. Create partner roles in the same branch in your Role Hierarchy.",
+      "B. Create partner roles in a separate branch in your Role Hierarchy.",
+      "C. Grant partner users access to the partner account using a Sharing Rule.",
+      "D. Reduce the number of roles to one to improve system performance."
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "A consultant for Cloud Kicks (CK) is asked to build a site for CK customers. As part of this site, a custom object will be used to manage customer subscriptions. These subscriptions will need to leverage advanced sharing rules to ensure that only appropriate customers can see these subscriptions. Which two user license types should be granted to customers to support this sharing requirement? Choose 2 answers",
+    "options": [
+      "A. Partner Community User",
+      "B. Customer Community Login User",
+      "C. Customer Community User",
+      "D. Customer Community Plus Login User"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "The Universal Containers Experience Cloud admin needs to move a site from one production org to another production org that it is not directly connected to. What is the recommended choice for moving the site from one org to the other?",
+    "options": [
+      "A. Deployment via Metadata API",
+      "B. Publication via Experience Builder",
+      "C. Deployment via Change Set",
+      "D. Lightning Bolt Export and Installation"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Get Cloudy Consulting wants to leverage ExperienceBundle for making updates to its community. What are the two key features of ExperienceBundle? Choose 2 answers",
+    "options": [
+      "A. ExperienceBundle allows us to programmatically edit any community built using Experience Builder.",
+      "B. ExperienceBundle enables creating experiences across orgs.",
+      "C. ExperimentBundle provides editable community metadata in a human-readable format.",
+      "D. ExperienceBundle provides editable community metadata in a human-readable format."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Ursa Major Solar would like to make an external user an Experience Site Moderator. What are two of the several moderation permissions available to assign an external user in order for them to be an effective Experience Site Moderator? Choose 2 answers",
+    "options": [
+      "A. Access Experience Management",
+      "B. Access Sharing Sets",
+      "C. Manage Setup",
+      "D. Manage Experiences"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Ursa Major Solar would like its Experience Cloud site's guest users to benefit from the suggestions that come from autocomplete on search terms. How should the administrator configure this?",
+    "options": [
+      "A. Use the Developer Console to add code to allow for autocomplete functionality.",
+      "B. In Salesforce Setup, type \"support settings\" in the quick find box. Under the Autocomplete header, select the objects to appear in autocomplete for guest users.",
+      "C. In the Search component property editor, open the Autocomplete section and click desired objects to appear in autocomplete. Select \"publicly available\".",
+      "D. In the Hero component property editor, open the Search Results section and click desired objects to appear in autocomplete. Select \"publicly available\"."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "In which two ways can Opportunities be shared with a Community User? Choose 2 answers",
+    "options": [
+      "A. Add a Partner Community profile to a Sharing Set and add Opportunities as an object in the Sharing Set.",
+      "B. Add a Customer Community Plus profile to a Sharing Set and add Opportunities as an object in the Sharing Set.",
+      "C. Create an owner-based sharing rule with a Customer Community User.",
+      "D. Create a criteria-based sharing rule with a Partner Community role."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "DreamHouse Realty (DR) has active participation of home owners and prospective buyers in its Experience Cloud site that uses Chatter. Recently, DR observed a significant number of comments being marked as spam. DR's Salesforce and Security teams did further analysis and identified the posts made by the spammers. DR's Management team has decided to remove all the spammers' posts and comments from the Experience Cloud site. What should the Experience Cloud consultant recommend to remove them?",
+    "options": [
+      "A. Utilize the Insights reports by creating and using a custom action to remove all the spammers' posts and comments.",
+      "B. Submit a high-priority case with Salesforce Support to remove all of the spammers' posts and comments. The site will be under maintenance state until resolution.",
+      "C. Experience Cloud site managers, moderators, and admins work together to remove all the spammers' posts and comments manually.",
+      "D. Enable Experience Cloud Einstein features to remove all the spammers' posts and comments as a background action."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "The Salesforce Administrator at Universal Containers (UC) has set up topics. UC is going through a rebranding phase and wants to simplify topics but keep articles that have been assigned to the topics. How should the Salesforce Administrator accomplish this?",
+    "options": [
+      "A. Mark old topics as Inactive and assign articles to the new active topics.",
+      "B. Merge similar topics in Content Management.",
+      "C. Delete existing topics and assign articles to newly created topics.",
+      "D. Keep existing topics and reassign articles to newly created topics."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) updates its Salesforce CMS content often to meet the needs of its customers. The site builder wants to use a template with out-of-the-box components that dynamically update the CMS content on its Experience Cloud site. Which template should the site builder use?",
+    "options": [
+      "A. Build Your Own (Aura)",
+      "B. Customer Service",
+      "C. Salesforce Tabs + Visualforce",
+      "D. Build Your Own (LWR)"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Recently, Ursa Major Solar (UMS) decided it no longer wants to utilize Data Categories to control article visibility for its customer portal. UMS's users will need to be logged in to the portal in order to view any Knowledge articles. Outside of Data Categories, what is another way UMS can control Knowledge article visibility?",
+    "options": [
+      "A. Permission Sets",
+      "B. Branding Sets",
+      "C. Sharing Rules",
+      "D. Audience Targeting"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) wants to organize content on its site so that users can easily search and browse for information. Which three features should CK use to accomplish this goal?",
+    "options": [
+      "A. Navigational Topics",
+      "B. Content Topics",
+      "C. Content Graph",
+      "D. Featured Topic",
+      "E. Navigation Tree"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers (UC) maintains multiple customer experiences, but only one profile for all customer users. No customer has access to more than one experience. Which two steps should the UC admin take to grant access to each customer? Choose 2 answers",
+    "options": [
+      "A. Create a permission set.",
+      "B. Select a permission set for a given experience.",
+      "C. Select the profile for a given experience.",
+      "D. Edit the applicable user profile."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "DreamHouse Realty (DR) plans to expand its business by offering insurance products to home buyers. DR will use its network of independent agents to manage claims in their region. Agents will need to work with DR on settlement and adjustment approvals. What should the Experience Cloud consultant recommend?",
+    "options": [
+      "A. Create a peer-to-peer forum for agents and share the URL with employees.",
+      "B. Create a digital experience for agents and share the URL with employees.",
+      "C. Create a digital experience for agents and an app for employees.",
+      "D. Create a self-service community for agents and an app for employees."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "What are three best practices when configuring self-registration for an Experience Cloud site? Choose 3 answers",
+    "options": [
+      "A. Assign a cloned standard site profile as the default for self-registration.",
+      "B. Use a restrictive default profile to begin with.",
+      "C. Create a separate profile for your self-service site and your partner portal.",
+      "D. Assign the standard site profile as the default for self-registration.",
+      "E. Use the same profile for your self-service site and your partner portal."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "What is a prerequisite for creating a user that has a Partner Community license?",
+    "options": [
+      "A. Select \"Enable as Partner\" in the Experience Workspace.",
+      "B. Ensure that the partner user has the \"Enabled as partner\" permission set.",
+      "C. The \"Enable as Partner\" action must be present on the Account page layout.",
+      "D. The \"Enable as Partner\" action must be present on the User page layout."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) recently went through a major rebranding effort that resulted in a new company logo along with new brand colors. UMS wants to update brand colors across all of its sites. The sites are built with Lightning templates. Which tool should the Experience Cloud consultant recommend to make these changes?",
+    "options": [
+      "A. ExperienceBundle",
+      "B. Experience Cloud Script Master",
+      "C. Site Builder",
+      "D. Lightning Builder"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "AW Computing wants to create a site that gives customers access to Knowledge articles and peer-to-peer conversations, with the aim of decreasing the number of calls to its support organization. What should AW Computing do to accomplish this goal?",
+    "options": [
+      "A. Give access to its internal orgs using Chatter groups",
+      "B. Open its Slack implementation to all customers",
+      "C. Create a site with the Customer Service template",
+      "D. Create a site with the Marketing Microsite template"
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) is building a new self-service site for its large global customer base. Customers will be posting questions, viewing Knowledge articles, downloading warranties, opening tickets, and registering their recent purchases. Purchases are stored in a custom object. UC has decided to use Customer Service template for the experience and Customer Community Plus license for the customers. Which limitation could cause a potential issue for UC?",
+    "options": [
+      "A. Customer Service template does not allow downloading documents out-of-the-box.",
+      "B. Customer Service template does not allow record pages for custom objects out-of-the-box.",
+      "C. Customer Community Plus license does not allow access to custom objects.",
+      "D. Customer Community Plus license allows only up to 2 million users per org."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "As a pilot, Ursa Major Solar's customers from California were assigned to a page variation for the Home page so that the layout looks slightly different than for customers from other states. The page variation uses a Rich Content Editor component assigned solely to Platinum customers. Who will be able to view the Rich Content Editor component?",
+    "options": [
+      "A. All Platinum customers",
+      "B. All customers from California",
+      "C. All customers",
+      "D. All Platinum customers from California"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Dreamscape Flowers needs to create a digital experience that meets the following requirements:\n* It allows for collaboration between customer and partner users.\n* Self-service for customer users is available.\n* Partner users create or resolve cases for their customers and need to see case data on a dashboard.\n* Partner users do not manage Leads, Opportunities, or Campaigns.\nWhich license type should a Salesforce Admin use for these partner users?",
+    "options": [
+      "A. Customer Community",
+      "B. Customer Community Plus",
+      "C. Employee Community",
+      "D. Partner Community"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Which two Community licenses allow records to be shared with a criteria-based sharing rule? Choose 2 answers",
+    "options": [
+      "A. Partner Community",
+      "B. Customer Community",
+      "C. Customer Community Plus",
+      "D. Customer Portal"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) is planning to create an HR desk for its employees. The Technology team recommends using Experience Cloud to build the HR help desk app. What should NTO consider when building the HR desk app?",
+    "options": [
+      "A. HR user profile is only available in Employee Cloud with Employee permission set license.",
+      "B. In order to protect employee privacy, the HR help desk app should be created in a different org than the main org.",
+      "C. In order to leverage organizational structure, the HR help app must be created in the main org.",
+      "D. HR user profile is only available in Enterprise and Performance Editions with HR permission set license."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) reports that 50% of calls to its support line are for repeatable issues. Using standard out-of-the-box functionality, in which three ways can NTO decrease its call volume using an Experience site? Choose 3 answers",
+    "options": [
+      "A. Create an FAQ Knowledge article.",
+      "B. Deploy a chatbox to address common questions.",
+      "C. Enable Chatter Questions to encourage peer-to-peer self-service",
+      "D. Create a public \"announcement only\" group for moderators to address common questions.",
+      "E. Create an FAQ rich text component on the Home page."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Zephyrus Relocation Services (ZRS) plans to build a portal for its partners. The portal needs to show company information and brand details on the Account Management page. Which templates should ZRS consider to build the portal? Choose 2 answers",
+    "options": [
+      "A. Help Center",
+      "B. Partner Central",
+      "C. Customer Service",
+      "D. Build Your Own"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Bloomington Caregivers (BC) wants to streamline back-end processes and workflows for its employees. BC recently learned about Lightning Bolt solutions for employees at a world tour event. Where should BC look for potential Lightning Bolt solutions?",
+    "options": [
+      "A. Salesforce AppExchange",
+      "B. Salesforce Accelerator Directory",
+      "C. Salesforce Accelerator Catalog",
+      "D. Salesforce Connect"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "The administrator of the Universal Containers customer site has been making changes in a sandbox and needs to push the changes to production. The administrator is comfortable with point and click changes but is not comfortable with managing code or more technical items. How should the administrator ensure the changes make it accurately to production?",
+    "options": [
+      "A. Use the ExperienceDeploy API to push the site to production.",
+      "B. Use Dataloader to migrate the site from sandbox to production.",
+      "C. Rebuild the site from scratch in production.",
+      "D. Create a change set, upload it to production, and deploy the change set."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "What is the most efficient way that a Salesforce Admin can create a single Experience Cloud Site user from a Contact?",
+    "options": [
+      "A. Enable the Account as a Customer Account so all Contacts in that Account become Customer users.",
+      "B. Email the Contact a link to the Self-Registration page for the site.",
+      "C. Use Data Loader to add the Contact in Salesforce as a Customer user.",
+      "D. Enable the Contact in Salesforce as a Customer user."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "An Experience site is built in an Unlimited org. Some of the pages within the site are exposed to guest users. How many page views are allowed per month?",
+    "options": [
+      "A. 1 million",
+      "B. 5 million",
+      "C. 100,000",
+      "D. 500,000"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar has a customer portal where both customers and employees can log in to view information about the company. The marketing team has created a special design of their logo and company branding for their Platinum customers, and would like the user interface in the portal to reflect that special design when a Platinum customer is logged in. Which functionality should the Experience Cloud manager use to achieve this?",
+    "options": [
+      "A. Themes",
+      "B. Templates",
+      "C. CMS Connect",
+      "D. Branding Sets"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar is utilizing audience targeting for specific components in its portal. Which two considerations regarding audience targeting are true? Choose 2 answers",
+    "options": [
+      "A. You can't assign audiences to the components in the template header and footer sections.",
+      "B. Available domains are created in the Administration workspace and associated with a community through a custom URL.",
+      "C. You can't assign record-based criteria to a component or branding set.",
+      "D. You can only have three audiences."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Ursa Major Solar (UMS) has business and person accounts in its Salesforce org. UMS has partner portals created for its Silver partners, DreamHouse Realty (DR) and Cloud Kicks (CK). UMS's Experience team is creating users for its partners. DR and CK users do not require access to opportunities, leads, and campaigns. What are the two considerations for creating partner users and granting access? Choose 2 answers",
+    "options": [
+      "A. Only business accounts can be created as partner users",
+      "B. Assign Partner Community license to partner users.",
+      "C. Assign Customer Community Plus license to partner users.",
+      "D. Only person accounts can be created as partner users."
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers (UC) is building a digital experience for its customers that supports custom case management and commerce solutions. These custom solutions each require more than 10 unmanaged custom objects that would be utilized by customers. Which two license types have single SKUs that would support this requirement for UC customers? Choose 2 answers",
+    "options": [
+      "A. Channel Account",
+      "B. Customer Community Plus",
+      "C. Commerce Portal",
+      "D. External Apps"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Cloud Kicks (CK) advises its diverse set of clients on how to use Experience Cloud. With new regulations taking effect, many of CK's clients want an easy and cost effective way to set up a site and gather their customers' communication preferences. How should CK help compile these preferences?",
+    "options": [
+      "A. Create a Lightning Bolt solution that already includes all the preferences.",
+      "B. Create a Lightning Bolt solution with a template and a login flow to gather the preferences.",
+      "C. Use the standard Preferences Chatbot to gather the preferences.",
+      "D. Build a Service Console to gather the preferences."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) is evaluating Experience Cloud for creating an onboarding app for new hires. Which two things should NTO consider when creating the onboarding app? Choose 2 answers",
+    "options": [
+      "A. Experience Cloud cannot be used for employee apps.",
+      "B. Not all Chatter posts inside Chatter groups within the employee app will be available in the main org.",
+      "C. Employee apps are only available in Unlimited Edition.",
+      "D. Chatter posts related to a record will be available in the employee app as well as the main org."
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Get Cloudy Consulting (GCC) is implementing a Salesforce-based solution for a global coffee brand. The coffee company works with agro research and coffee growers from around the world. These researchers will submit their recommendations in the system which will go through an approval process before reaching coffee growers who will ultimately use those recommendations during cultivation. The Design team estimates the need for at least 20 custom objects given that the coffee company plans to use Salesforce to also manage incentives, compensations, distribution, and projections. Which user license should GCC recommend for the researchers?",
+    "options": [
+      "A. Customer Community",
+      "B. External Apps",
+      "C. Partner Community Plus",
+      "D. Customer Community Plus"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers is implementing a customer community. What sharing mechanism should be used to allow customers to view their own cases even after those cases are assigned to a support agent?",
+    "options": [
+      "A. OWD and Apex Sharing",
+      "B. Sharing Set",
+      "C. Case co-ownership using Super User access",
+      "D. Sharing Map and custom permission set"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "A manager at Ursa Major Solar is responsible for creating and editing only the community users for the Partner Community they have recently set up using Experience Cloud. However, the manager is able to make organizational changes to the user records of the internal users as well. What could be the possible issue here?",
+    "options": [
+      "A. The manager has been given the Manage Profiles and Permission Sets permission.",
+      "B. The manager has been given the Manage Customer Users permission.",
+      "C. The manager has been given the Manage User permission.",
+      "D. The manager has been given the Manage External Users permission."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "What accurately sequences the necessary steps to create a partner user from an enabled partner account?",
+    "options": [
+      "A. 1) Edit the user record to assign the correct role/profile.\n2) View the partner account contact.\n3) Select Manage External User.\n4) Select Enable Partner User.\n5) Save.",
+      "B. 1) View the partner account contact.\n2) Select Manage External User.\n3) Select Enable Partner Account.\n4) Edit the user record to assign the correct role and profile.\n5) Save.",
+      "C. 1) View the partner account contact.\n2) Select Manage External User.\n3) Select Enable Partner User.\n4) Edit the user record to assign the correct role/profile.\n5) Save.",
+      "D. 1) Edit the user record to assign the correct role/profile.\n2) View the partner account contact.\n3) Select Manage External User.\n4) Select Enable Partner Account.\n5) Save."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Northern Trail Outfitters (NTO) is building a digital experience for its independent researchers who will be collaborating with NTO's staff on their research-related submissions. Which user visibility setting needs to be enabled at a minimum?",
+    "options": [
+      "A. None",
+      "B. Site User Visibility",
+      "C. Guest User Visibility",
+      "D. Portal User Visibility"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) wants to give its partners the content, data, and tools they need to sell more solar panels. Which three Partner Relationship Management features should the system administrator utilize on UMS's site? Choose 3 answers",
+    "options": [
+      "A. Content Flagging",
+      "B. Service Console",
+      "C. Deal Registration",
+      "D. Lead Distribution",
+      "E. Market Development Fund"
+    ],
+    "correct": [
+      2,
+      3,
+      4
+    ],
+    "multiple": true
+  },
+  {
+    "question": "A consultant is setting up an experience for a client in a new org. The client insists on using standard profiles for external users. Which step is required in order to use standard profiles in an experience?",
+    "options": [
+      "A. \"Allow using standard external profiles for self-registration, user creation, and login\" must be enabled.",
+      "B. Create a permission set with \"Allow standard external profiles\" checked and assign to all external users.",
+      "C. Ensure the standard profiles have \"Allow using standard external profiles for self-registration, user creation, and login\" set to True.",
+      "D. Customer Community Plus Login Experience license needs to be used."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) is planning to build a portal for its partners. Among other things, UMS will be distributing leads to its partners in the portal. Which standard component can UMS leverage if it elects to use Partner Central template?",
+    "options": [
+      "A. Lead Distribution",
+      "B. Lead Inbox",
+      "C. Lead Selector",
+      "D. Lead Flow"
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers is implementing a Partner Community. Which sharing setting would allow users to collaborate with their peers who work for the same partner firm, but not with any users outside of their firm?",
+    "options": [
+      "A. Community User Visibility",
+      "B. Chatter Group Member Visibility",
+      "C. Site User Visibility",
+      "D. Portal User Visibility"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) wants to differentiate between the leads created by partners and the leads created by its own Sales team. All lead records are shared with partners; however, some of the information captured by the Sales team on the lead record should not be shared with partners. Which two steps should UMS take at a minimum in order to meet the requirement? Choose 2 answers",
+    "options": [
+      "A. Create Lead Record Types for Lead Distribution.",
+      "B. Enable \"Lead Sharing\" in Digital Experience settings.",
+      "C. Create a separate channel for partners in PRM Workspaces.",
+      "D. Create Page Layouts for Lead Distribution."
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Which three topic types can be used in an Aura site? Choose 3 answers",
+    "options": [
+      "A. Content Topic",
+      "B. Standard Topic",
+      "C. Featured Topic",
+      "D. Navigational Topic",
+      "E. Deleted Topic"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "How can records owned by Customer Community users be shared with internal users?",
+    "options": [
+      "A. Create a Sharing Set that includes a Customer Community profile and create a Share Group for the Sharing Set.",
+      "B. Create an owner-based sharing rule to share records owned by a Customer Community role with all internal users.",
+      "C. Create a Share Group for a Customer Community profile that is not associated with a Sharing Set.",
+      "D. Use the standard Is Owned By External User checkbox on records to create a criteria-based sharing rule to share records owned by Customer Community users with all internal users."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "A consultant recently finished gathering requirements for a Cloud Kicks (CK) project that will launch five new Customer Experience Cloud sites worldwide, all on a brand new Salesforce org. The purpose of these sites is to generate buzz around new CK models and crowdsource new ideas for the R&D department. The consultant knows that they need to enable moderation and rate limit rules as part of their planning and must meet the following requirements:\n* Each site must have three unique content moderation rules that flag specific keywords.\n* Each site must have four unique rate rules that govern posting limits.\n* All authenticated users must be able to post on demand.\nWhat should the consultant consider doing before beginning work on these sites?",
+    "options": [
+      "A. Ensure that both the notify and freeze actions for all site rate rules are implemented.",
+      "B. Notify the stakeholders that the number of content moderation rules, but not rate rules, exceeds the org limit.",
+      "C. Notify the stakeholders that the number of rate rules, but not content moderation rules, exceeds the org limit.",
+      "D. Notify the stakeholders that the number of both moderation and rate rules exceeds the org limit."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers (UC) works with regional partners to sell localized products. UC is actively accepting new partner applications in certain regions. Partners can only apply using UC's referral program, and the application form in certain regions can potentially contain a varying degree of sensitive information. The list of existing partners must not be shared with the general public. What should the Experience Cloud consultant recommend?",
+    "options": [
+      "A. Create an app for the internal business development team and allow them to generate token-based referral links for existing partners in their region.",
+      "B. Create a public site for existing partners and allow them to generate token-based referral links for prospect partners.",
+      "C. Create a public site for prospect partners, show them a nondisclosure agreement, and allow them to fill out an application form on the site.",
+      "D. Create an authenticated digital experience for partners and allow them to refer other partners in their region."
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) has a subscription model to send new sneakers to customers every month. Customers log in to the CK site, where they can manage their accounts, manage and create cases, and submit refund claims. CK also provides access to articles from its Knowledge base. Which template should CK use to give customers the access they need?",
+    "options": [
+      "A. Build Your Own",
+      "B. Microsite",
+      "C. Help Center",
+      "D. Account Portal"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) has built a site using Salesforce Experience Builder. The CTO of CK wants to give customers the ability to log in to the site using their Google credentials. CK also wants to access customers' basic Google profile data when they log in so the company can serve content that matches customers' interests. How should the Experience Cloud consultant implement this?",
+    "options": [
+      "A. Set up a login flow for communities that accepts the customers' Google credentials and matches with the credentials stored on the user records in Salesforce.",
+      "B. Create a custom self-registration page and a custom login page by using Visualforce and Apex controllers.",
+      "C. Create an Authentication Provider by choosing Google as the provider type and add relevant parameters to access the customers' basic profile data.",
+      "D. Create a custom login page using Lightning components and use the Google REST API to access customers' basic profile data."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "What does a system administrator need to do when creating Experience Cloud users?",
+    "options": [
+      "A. Add user to an account as a contact record.",
+      "B. Add user to an account as a user record.",
+      "C. Click the \"Log In to Site as User\" button.",
+      "D. Assign Partner Community Plus license to the user."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Zephyrus Relocation (ZRS) plans to launch a public site. ZRS would like to leverage a topic catalog so that site users can see all the organized topics in one place and easily navigate to any topic or subtopic. Which step is required to set up a topic catalog?",
+    "options": [
+      "A. Create at least one subtopic and add the More Topics... link when editing the navigation menu.",
+      "B. Create at least one topic along with its subtopic.",
+      "C. Enable Topic Hierarchy and create at least one topic with two subtopics.",
+      "D. Create at least one topic and add the More Topics... link when editing the navigation menu."
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar would like content from Salesforce CMS to be queried when users search for keywords in its customer portal. Which setting must be turned on in order for Global Search in Experience Builder to query content in Salesforce CMS?",
+    "options": [
+      "A. Community must be activated.",
+      "B. Sharing Rules must be set to Read/Write.",
+      "C. Search must be enabled for the selected CMS Channel.",
+      "D. Gather Customer Insights Data must be selected."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "Universal Containers' (UC) Salesforce org uses SAML SSO with a third-party identity provider for internal user authentication. UC now wants to extend this capability for Experience Cloud site users as well. What should the UC administrator ensure in order to successfully implement SAML SSO for the Experience Cloud site?",
+    "options": [
+      "A. Register the Experience Cloud site as an Identity Provider in SAML settings.",
+      "B. Create a Visualforce page that receives and validates the SAML assertion.",
+      "C. Use the site login URL as an endpoint where SAML assertion is made.",
+      "D. Create a Connected App with custom attributes before configuring SAML settings."
+    ],
+    "correct": 2,
+    "multiple": false
+  },
+  {
+    "question": "The Experience Cloud site manager of Cloud Kicks has enabled reputation for its community members. As per the recommendation given by the Experience Cloud consultant, a decision was made to use the out of the box features. Which two things happen automatically when the site manager enables automation? Choose 2 answers",
+    "options": [
+      "A. Customer portal members gain the ability to provide badges to other members.",
+      "B. Inactive and active members are assigned default reputation points.",
+      "C. Chatter influence is removed from the Contribution section on the Profile page.",
+      "D. Default point system and set of reputation levels become available."
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "Universal Containers has Contact and Account objects set to Public Read Only for internal users, but an Experience Cloud user is not able to view Contacts and Accounts. How should you fix this issue?",
+    "options": [
+      "A. The external sharing model should be updated so that the Account object is private but the Contact object remains Public Read Only",
+      "B. Sharing rules should be configured on each object to give Read Only access to Experience Cloud users.",
+      "C. The existing sharing model should be updated so that the Contact and Account Objects are private, and sharing rules should be configured on each individual object to give Public Read Only access to Experience Cloud users.",
+      "D. The internal sharing model should be updated so that the Contact and Account objects are Public Read Only."
+    ],
+    "correct": 1,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) wants to create a public site to recruit potential volunteers. Volunteering events are stored in a custom VolunteeringEvent object. How can CK give guest users access to a custom object?",
+    "options": [
+      "A. Through guest user roles",
+      "B. Through guest user Sharing Sets",
+      "C. Through guest user organization-wide defaults (OWD)",
+      "D. Through guest user Sharing Rules"
+    ],
+    "correct": 3,
+    "multiple": false
+  },
+  {
+    "question": "Ursa Major Solar (UMS) works with local installation companies. The installers need to collaborate with their co-workers as well as with UMS staff. Which user visibility setting needs to be enabled at a minimum?",
+    "options": [
+      "A. Portal User Visibility",
+      "B. Site User Visibility",
+      "C. Guest User Visibility",
+      "D. Community User Visibility"
+    ],
+    "correct": 0,
+    "multiple": false
+  },
+  {
+    "question": "Cloud Kicks (CK) uses SSO (Single Sign-on) for its customer portal. The customer portal is built on the Customer Service template which uses LDS (Lightning Design System) and has public pages that use Lightning Web Components. CK has also set up the Salesforce Content Delivery Network (CDN) for its domain, which CK is planning to change. What should CK consider before making this change?",
+    "options": [
+      "A. Changing the Salesforce CDN overwrites LDS defaults.",
+      "B. Changing the Salesforce CDN affects SAML SSO settings for all custom URLs in that domain.",
+      "C. Changing the Salesforce CDN impacts the AppExchange packages in the org that use Documents object.",
+      "D. Changing the Salesforce CDN impacts definitions of all Lightning Web Components used in public pages."
+    ],
+    "correct": 1,
+    "multiple": false
+  }
+]

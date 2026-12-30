@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salesforce Platform Developer I Quiz</title>
+  <script src="../theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <script>
+    window.QUIZ_CONFIG = {
+      cert: 'developer',
+      title: 'Platform Developer I',
+      level: 'Certificação Profissional',
+      description: 'Teste seus conhecimentos - Salesforce Platform Developer I.',
+      dataFile: './developer.json',
+      passThreshold: 0.68,
+      simuladoSize: 60,
+      codeFormatting: true   // destaca trechos de código (Apex, SOQL, Visualforce, LWC)
+    };
+  </script>
+</head>
+<body class="cert-developer">
+
+  <!-- As telas (início, quiz, resultado) são montadas por ../quiz.js -->
+  <div id="app"></div>
+  <noscript>Este simulado precisa de JavaScript para funcionar.</noscript>
+
+  <script src="../codeformat.js"></script>
+  <script src="../quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salesforce Sales Cloud Quiz</title>
+  <script src="../theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <script>
+    window.QUIZ_CONFIG = {
+      cert: 'sales',
+      title: 'Sales Cloud Consultant',
+      level: 'Certificação Especialista',
+      description: 'Teste seus conhecimentos - Salesforce Sales Cloud Consultant.',
+      dataFile: './salescloud.json',
+      passThreshold: 0.69,
+      simuladoSize: 60
+    };
+  </script>
+</head>
+<body class="cert-sales">
+
+  <!-- As telas (início, quiz, resultado) são montadas por ../quiz.js -->
+  <div id="app"></div>
+  <noscript>Este simulado precisa de JavaScript para funcionar.</noscript>
+
+  <script src="../codeformat.js"></script>
+  <script src="../quiz.js"></script>
+</body>
+</html>
